@@ -5,6 +5,8 @@
 No one
 
 ### Meeting Summary
-Worked on project proposal
+Drafted project proposal
+Talked through project and responsibilities
 
 ### Duration
+40 mins
