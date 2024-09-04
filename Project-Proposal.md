@@ -20,6 +20,12 @@
 - challenging but achievable
 - responsive/adjustable
 - hosting: costs 
-       - could attempt to partner with company that supplies free period products in bathrooms
+       - could attempt to partner with a company that supplies free period products in bathrooms
 - security
 - functionality
+
+Tasks:
+Rachel - requirements
+Ashley- positive feasibility
+elizabeth - overview
+lily - challenging feasibility
