@@ -1,3 +1,28 @@
+# 9/06/24
+
+
+### Absent
+No one
+
+### Meeting Summary
+
+**What have you done?**
+- Finalized project proposal
+- Assigned development roles
+
+**What are you working on?**
+- Finalize project proposal presentation
+- Design logo/homepage
+
+**What do you plan to do next?**
+- Present
+- Set up dev environments
+
+### Duration
+40 mins
+
+
+
 # 8/30/24
 
 
