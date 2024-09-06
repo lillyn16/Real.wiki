@@ -16,6 +16,10 @@ Pages for more background information about the application will be included suc
 - security
 - functionality
 
+### Positive Feasibility 
+Creating a period tracker website presents several positive feasibility aspects. Our team, with its diverse expertise in computer science and graphic design, is well-equipped to design, develop, and maintain the website. The project can be scoped to fit within our allotted timeframe, allowing us to focus on essential features such as cycle tracking calendar, period prediction, and health tips. Success in this project could open opportunities for monetization through advertisements, premium features, or partnerships with health brands. Additionally, we have access to a wide range of web development tools and frameworks, including HTML, CSS, and backend technologies like C#, and SQL databases, all of which can be utilized to build the website.
+
+
 Tasks:
 Ashley- positive feasibility
 lily - challenging feasibility
