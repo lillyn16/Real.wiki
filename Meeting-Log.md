@@ -1,3 +1,21 @@
+# 9/27/24
+
+
+### Absent
+Lilly Neeson
+
+### Meeting Summary
+
+**What have you done?**
+- Finalized User Story
+- Began Design Documentation
+
+## What do you plan to do next?
+-Meet to put together the class and component diagrams
+
+## Duration
+40 mins
+
 # 9/06/24
 
 
