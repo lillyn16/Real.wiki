@@ -11,14 +11,14 @@ Lilly Neeson
 - Began Design Documentation
 
 ## What do you plan to do next?
--Meet to put together the class and component diagrams
+- Meet to put together the class and component diagrams
 
 ## Duration
 40 mins
 
 
 
-# 9/06/24
+# 9/10/24
 
 
 ### Absent
