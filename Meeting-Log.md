@@ -16,6 +16,24 @@ Lilly Neeson
 ## Duration
 40 mins
 
+
+
+# 9/06/24
+
+
+### Absent
+No one
+
+### Meeting Summary
+
+**What have you done?**
+- Practice Presentation
+
+### Duration
+40 mins
+
+
+
 # 9/06/24
 
 
