@@ -1,3 +1,23 @@
+# 10/04/24
+
+
+### Absent
+Rachel Basinski
+
+### Meeting Summary
+
+**What have you done?**
+- Designed mockups
+- Finished up diagrams
+
+## What do you plan to do next?
+- Begin work on coding starting next week
+
+## Duration
+1 hour and 20 mins
+
+
+
 # 9/27/24
 
 
