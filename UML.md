@@ -8,4 +8,3 @@
 
 
 ### UML Mock Up Design
-![image](https://photos.fife.usercontent.google.com/pw/AP1GczPnZ2uXjGepv5L2JL3JM9ZDb_MY7K04UA1LvQrYhN6ZLrpJ54irh6eJeg=w1270-h1510-s-no-gm?authuser=0)
