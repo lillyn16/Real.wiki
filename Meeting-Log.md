@@ -1,3 +1,121 @@
+# 10/29/24
+
+
+### Absent
+No one
+
+### Meeting Summary
+
+**What have you done?**
+- Continued work on code
+- Went over presentation/demo
+
+## What do you plan to do next?
+- Work on respective areas of code: Elizabeth and Ashley on Front End, Rachel on Connecting/Backend, Lilly focusing on database
+- Finish up power point for Code Phase #1
+
+## Duration
+40 mins
+
+
+# 10/25/24
+
+
+### Absent
+No one
+
+### Meeting Summary
+
+**What have you done?**
+- Continued work on code
+- Fleshed out calendar on front end
+
+## What do you plan to do next?
+- Work on respective areas of code: Elizabeth and Ashley on Front End, Rachel on Connecting/Backend, Lilly focusing on database
+- Work on power point for Code Phase #1
+
+## Duration
+40 mins
+
+
+# 10/23/24
+
+
+### Absent
+No one
+
+### Meeting Summary: in-class meeting
+
+**What have you done?**
+- Continued work on code
+
+## What do you plan to do next?
+- Work on respective areas of code: Elizabeth and Ashley on Front End, Rachel on Connecting/Backend, Lilly focusing on database
+
+## Notes:
+- Continue to flesh out Calendar section as that is what will set us apart
+
+## Duration
+40 mins
+
+
+# 10/18/24
+
+
+### Absent
+No one
+
+### Meeting Summary
+
+**What have you done?**
+- Continued work on code
+
+## What do you plan to do next?
+- Work on respective areas of code: Elizabeth and Ashley on Front End, Rachel on Connecting/Backend, Lilly focusing on database
+
+## Duration
+20 mins
+
+
+# 10/16/24
+
+
+### Absent
+Lilly Neeson
+
+### Meeting Summary: in-class meeting
+
+**What have you done?**
+- Continued work on code
+
+## What do you plan to do next?
+- Work on respective areas of code: Elizabeth and Ashley on Front End, Rachel on Connecting/Backend, Lilly focusing on database
+
+## Duration
+40 mins
+
+
+
+# 10/11/24
+
+
+### Absent
+No one
+
+### Meeting Summary
+
+**What have you done?**
+- Finished diagrams
+- Continued work on code
+
+## What do you plan to do next?
+- Work on respective areas of code: Elizabeth and Ashley on Front End, Rachel on Connecting/Backend, Lilly focusing on database
+
+## Duration
+40 mins
+
+
+
 # 10/04/24
 
 
